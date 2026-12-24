@@ -1,7 +1,7 @@
 # PointingStickSwitch · 指点杆开关
 
 [![Windows checks](https://github.com/Yifan0718/PointingStickSwitch/actions/workflows/windows.yml/badge.svg)](https://github.com/Yifan0718/PointingStickSwitch/actions/workflows/windows.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: NC-MIT 1.1](https://img.shields.io/badge/License-NC--MIT%201.1-blue.svg)](LICENSE)
 
 Windows 指点杆一键开关。安装后通过桌面图标启用或关闭指点杆，日常操作免 UAC，自动保存和恢复状态。按硬件接口识别设备，同一接口的不同品牌、地区和商品型号共用识别规则。
 
@@ -76,4 +76,4 @@ The compatibility table records driver sources, automated tests and hardware val
 
 ## 许可与贡献
 
-项目使用 [MIT](LICENSE) 许可。第三方材料见 [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md)，新增硬件与贡献流程见 [CONTRIBUTING](CONTRIBUTING.md)。
+项目原创代码采用 [NC-MIT 1.1](LICENSE) 许可，仅限非商业用途，商用须另购授权。第三方材料见 [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md)，新增硬件与贡献流程见 [CONTRIBUTING](CONTRIBUTING.md)。
